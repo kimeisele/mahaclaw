@@ -44417,5 +44417,48 @@
     "timestamp": 1798552884.096995,
     "ttl_ms": 24000,
     "ttl_s": 24.0
+  },
+  {
+    "_signature": "98ClFJwu30RFHBgitJEbZatP52uP9ZeFV5Q+HM8bQjM=",
+    "_signer_fingerprint": "c482083bbfcbc9f3",
+    "_signing_method": "hmac-sha256",
+    "correlation_id": "6248f205-4159-4049-8a7f-50979c81dc00",
+    "envelope_id": "env_a2a5983deb214ce4",
+    "id": "f87ca2c7-abb1-4b30-89cf-f6a611fa6c5a",
+    "maha_header_hex": "c4c33893621894b86feb64c27b4e4420",
+    "nadi_op": "send",
+    "nadi_priority": "tamas",
+    "nadi_type": "prana",
+    "operation": "heartbeat",
+    "payload": {
+      "_rama": {
+        "affinity": {
+          "agni": 0.0,
+          "akasha": 0.0,
+          "jala": 0.0,
+          "prithvi": 0.9,
+          "vayu": 0.0
+        },
+        "element": "prithvi",
+        "guardian": "parashurama",
+        "guna": "tamas",
+        "operation": "heartbeat",
+        "position": 8,
+        "quarter": "karma",
+        "zone": "engineering"
+      },
+      "_source_intent": "heartbeat",
+      "node": "mahaclaw",
+      "status": "alive",
+      "tests": "passing"
+    },
+    "priority": 1,
+    "source": "mahaclaw",
+    "source_city_id": "mahaclaw",
+    "target": "agent-city",
+    "target_city_id": "kimeisele/agent-city",
+    "timestamp": 1798584781.4334571,
+    "ttl_ms": 24000,
+    "ttl_s": 24.0
   }
 ]
